@@ -4,7 +4,7 @@ export default function Home() {
       <div className="card">
         <h1 className="glow">Redux Learning Platform</h1>
         <p>
-          Інтерактивний спосіб зрозуміти Redux, Toolkit та асинхронні процеси.
+          Інтерактивний спосіб зрозуміти Redux, Toolkit та асинхронні процеси
         </p>
       </div>
 

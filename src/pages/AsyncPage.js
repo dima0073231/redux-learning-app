@@ -8,7 +8,7 @@ export default function AsyncPage() {
   return (
     <div className="container">
 
-      {/* Описание */}
+    
       <div className="card">
         <h1 className="glow">Async Redux</h1>
         <p>
@@ -16,13 +16,10 @@ export default function AsyncPage() {
         </p>
       </div>
 
-      {/* Кнопка */}
       <div className="card">
         <button onClick={() => dispatch(fetchUsers())}>
           🚀 Завантажити користувачів
         </button>
-
-        {/* Статусы */}
         {status === 'loading' && (
           <div className="status loading">Loading...</div>
         )}
@@ -36,7 +33,6 @@ export default function AsyncPage() {
         )}
       </div>
 
-      {/* Список */}
       <div>
         {data.map(user => (
           <div key={user.id} className="card">

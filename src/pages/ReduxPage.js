@@ -12,7 +12,7 @@ export default function ReduxPage() {
       <div className="card">
         <h1 className="glow">Redux</h1>
         <p>
-          Redux — це глобальне сховище стану. Дані змінюються через dispatch → reducer → новий state.
+          Redux — це глобальне сховище стану. Дані змінюються через dispatch - reducer - новий state
         </p>
       </div>
 
